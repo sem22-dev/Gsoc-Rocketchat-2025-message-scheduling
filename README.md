@@ -12,7 +12,22 @@ This project introduces a native message scheduling feature in Rocket.Chat, empo
 
 This repository serves as both the final report of my Google Summer of Code 2025 project and a reference guide for future contributors.
 
----
+--- 
+
+## Contributing & Developer Notes
+
+This repository serves as a reference implementation and final report
+for the Rocket.Chat Message Scheduling feature developed during GSoC 2025.
+
+Developers interested in extending or maintaining this feature should
+work directly in the main Rocket.Chat codebase.
+
+### Getting Started
+
+1. Clone the Rocket.Chat repository:
+   ```bash
+   git clone https://github.com/RocketChat/Rocket.Chat.git
+   cd Rocket.Chat
 
 ## 📌 Project Abstract
 
